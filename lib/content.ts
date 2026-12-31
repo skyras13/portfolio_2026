@@ -19,6 +19,15 @@ export const EXPERIENCE: Experience[] = [
     tags: ["Network Management", "Orchestration", "AI", "MCP", "Team Lead"],
   },
   {
+    date: "Dec 2025 — Now",
+    role: "Founder",
+    company: "Skdaddle LLC",
+    type: "Software company · Web + Mobile",
+    current: true,
+    desc: "The company behind Hopechest, ClearReport, and Mutiny, all live on the web, iPhone, and Android, and the upcoming Just Write.",
+    tags: ["Founder", "Product", "Web", "iOS", "Android"],
+  },
+  {
     date: "Jan 2025 — Now",
     role: "Senior Software Developer",
     company: "Ag Genius",
@@ -53,7 +62,7 @@ export const EXPERIENCE: Experience[] = [
   },
 ];
 
-export type FeaturedKind = "tether" | "clear" | "cruz" | "ag";
+export type FeaturedKind = "hopechest" | "clear" | "mutiny" | "write" | "network" | "ag";
 
 export type Featured = {
   kind: FeaturedKind;
@@ -66,35 +75,67 @@ export type Featured = {
   role: string;
   link: string;
   href?: string;
+  ios?: string;
+  android?: string;
 };
 
 export const FEATURED: Featured[] = [
   {
-    kind: "tether",
+    kind: "hopechest",
     group: "skdaddle",
-    category: "SaaS · B2C",
-    title: "Tether",
-    tagline: "A slow, shared journal for two.",
-    desc: "Couples and families write alone each day, then unlock each other's answers side-by-side. Hand-written prompts — no AI filler — designed to surface the small things that usually go unsaid. Private by default; exportable as a bound book.",
-    stack: ["Next.js", "Full-stack", "SaaS"],
+    category: "SaaS · Web + Mobile",
+    title: "Hopechest",
+    tagline: "Write it alone. Open it together.",
+    desc: "A shared journal for couples, families, or just you. One question arrives each day, and every answer stays sealed until everyone has written theirs. Then they all open at once. After 90 days, the opened answers become an album you can keep.",
+    stack: ["Next.js", "iOS", "Android", "SaaS"],
     role: "Co-founder · Full-stack build",
-    link: "tether.skdaddle.com",
-    href: "https://tether.skdaddle.com",
+    link: "hopechest.app",
+    href: "https://hopechest.app",
+    ios: "https://apps.apple.com/app/id6805715119",
+    android: "https://play.google.com/store/apps/details?id=com.skdaddle.tether",
   },
   {
     kind: "clear",
     group: "skdaddle",
-    category: "SaaS · B2B Healthcare",
-    title: "Clear Report",
-    tagline: "Incident reporting for California assisted-living facilities.",
-    desc: "AI reviews every incident report for liability language before it leaves the building. Guides CNAs through LIC 624, LIC 624A, and SOC 341 wizards. Compliance deadline tracking, multi-facility admin, role-based workflows.",
-    stack: ["AI Review", "Healthcare", "Compliance"],
+    category: "SaaS · B2B Healthcare · Web + Mobile",
+    title: "ClearReport",
+    tagline: "Incident reporting for California assisted living.",
+    desc: "Guides care staff through LIC 624, LIC 624A, and SOC 341 reports on the web or on the phone in their hand. An AI-assisted word check flags opinion and guesswork and suggests factual wording that staff can accept or decline. Deadline tracking, admin review, and a full audit trail come built in.",
+    stack: ["AI Review", "Healthcare", "Compliance", "iOS", "Android"],
     role: "Co-founder · Full-stack build",
-    link: "clearreport.skdaddle.com",
-    href: "https://clearreport.skdaddle.com",
+    link: "useclearreport.com",
+    href: "https://www.useclearreport.com",
+    ios: "https://apps.apple.com/app/id6822159878",
+    android: "https://play.google.com/store/apps/details?id=com.skdaddle.clearreport",
   },
   {
-    kind: "cruz",
+    kind: "mutiny",
+    group: "skdaddle",
+    category: "Party game · Web + Mobile",
+    title: "Mutiny",
+    tagline: "A party game of hidden traitors on the high seas.",
+    desc: "Social deduction for 6–16 players in one room. The TV is the ship, and every phone is a secret hand of cards. Mutineers plot at night; by day the crew argues, accuses, and votes someone off the plank. 24 roles, seven play packs, and guests always join free.",
+    stack: ["Next.js", "Supabase", "Realtime", "iOS", "Android"],
+    role: "Co-founder · Full-stack build",
+    link: "mutiny.skdaddle.com",
+    href: "https://mutiny.skdaddle.com",
+    ios: "https://apps.apple.com/app/id6819818398",
+    android: "https://play.google.com/store/apps/details?id=com.skdaddle.mutiny",
+  },
+  {
+    kind: "write",
+    group: "skdaddle",
+    category: "Ed-tech · Waitlist open",
+    title: "Just Write",
+    tagline: "A writing gym for your own words.",
+    desc: "Five-minute lessons and one longer piece a week that you write yourself, for people who feel AI is making them weaker writers. The core promise: AI never writes, rewrites, or completes your text. Not open yet — the waitlist is.",
+    stack: ["Next.js", "TypeScript", "Ed-tech"],
+    role: "Co-founder · Full-stack build",
+    link: "justwrite.skdaddle.com",
+    href: "https://justwrite.skdaddle.com",
+  },
+  {
+    kind: "network",
     group: "dorado",
     category: "Networking + AI · Enterprise",
     title: "AI Network Management",
@@ -166,13 +207,40 @@ export const OTHER: Other[] = [
   },
 ];
 
+export const GAMES: Other[] = [
+  {
+    category: "Story + strategy · iOS",
+    title: "Oar & Omen",
+    desc: "A funny game of hard choices after the fall of Troy. Get four officers, forty men, and one ambitious goat home across the Aegean in voyages of about ten minutes.",
+    stack: ["Godot", "GDScript", "Ink"],
+    role: "In development",
+    link: "In development",
+  },
+  {
+    category: "Found-phone mystery · iOS",
+    title: "Dead Signal: Rushville",
+    desc: "A podcaster vanished during a 14-second, town-wide TV blackout, and you have her phone. Work through the evidence alone or with a friend over SharePlay.",
+    stack: ["Swift", "SwiftUI", "SharePlay"],
+    role: "In development",
+    link: "In development",
+  },
+  {
+    category: "Horde-survival roguelite · iOS",
+    title: "Prompt Rot",
+    desc: "A one-thumb satire of unchecked AI code slop. Hold the staging server for 12 minutes, draft plain-English upgrades, and survive the Friday 5:00 PM production deploy.",
+    stack: ["Godot", "GDScript"],
+    role: "In development",
+    link: "In development",
+  },
+];
+
 export const HATS: ReadonlyArray<[string, string]> = [
   ["Full-stack development", "Front to back. Whatever the job needs."],
-  ["Team lead", "Leading distributed teams across products and time zones."],
-  ["Mobile apps", "Shipped consumer apps used by thousands daily."],
+  ["Lead engineer + team lead", "Leading distributed teams across products and time zones."],
+  ["Mobile apps", "Three products live on iPhone and Android. Shipped consumer apps used by thousands daily."],
   ["Product management", "Budget, hiring, and roadmap across international teams."],
-  ["SaaS operator", "Co-owner of skdaddle — two live products, more in build."],
-  ["AI + LLM systems", "MCP-based systems in production."],
+  ["SaaS operator", "Co-owner of Skdaddle LLC — three live products, more in build."],
+  ["AI platform engineering", "LLM and MCP-based systems in production."],
   ["Networking", "Enterprise network management. Becoming deeply fluent."],
   ["Generalist", "New domain? Give me two weeks."],
 ];

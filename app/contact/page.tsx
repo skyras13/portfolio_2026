@@ -17,7 +17,7 @@ export default function ContactPage() {
         />
         <div className="contact-inner">
           <p className="contact-lead">
-            Full-time roles, contracts under skdaddle, or a conversation about AI + networking —
+            Full-time roles, contracts under Skdaddle LLC, or a conversation about AI + networking —
             I read every email.
           </p>
           <ContactEmail />
@@ -28,11 +28,17 @@ export default function ContactPage() {
             <a href="https://skdaddle.com" target="_blank" rel="noreferrer">
               skdaddle.com
             </a>
-            <a href="https://tether.skdaddle.com" target="_blank" rel="noreferrer">
-              tether.skdaddle.com
+            <a href="https://hopechest.app" target="_blank" rel="noreferrer">
+              hopechest.app
             </a>
-            <a href="https://clearreport.skdaddle.com" target="_blank" rel="noreferrer">
-              clearreport.skdaddle.com
+            <a href="https://www.useclearreport.com" target="_blank" rel="noreferrer">
+              useclearreport.com
+            </a>
+            <a href="https://mutiny.skdaddle.com" target="_blank" rel="noreferrer">
+              mutiny.skdaddle.com
+            </a>
+            <a href="https://justwrite.skdaddle.com" target="_blank" rel="noreferrer">
+              justwrite.skdaddle.com
             </a>
           </div>
         </div>

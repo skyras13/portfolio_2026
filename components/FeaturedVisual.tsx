@@ -1,6 +1,6 @@
 import type { FeaturedKind } from "@/lib/content";
 
-function CruzVis() {
+function NetworkVis() {
   const nodes: ReadonlyArray<[number, number, string]> = [
     [120, 30, "LLM"],
     [50, 90, "MCP"],
@@ -11,9 +11,9 @@ function CruzVis() {
     [120, 180, "UI"],
   ];
   return (
-    <svg className="cruz-vis" viewBox="0 0 240 200" fill="none" aria-hidden="true">
+    <svg className="network-vis" viewBox="0 0 240 200" fill="none" aria-hidden="true">
       <defs>
-        <radialGradient id="cruzGlow" cx="50%" cy="50%" r="50%">
+        <radialGradient id="networkGlow" cx="50%" cy="50%" r="50%">
           <stop offset="0%" stopColor="var(--accent)" stopOpacity="0.6" />
           <stop offset="100%" stopColor="var(--accent)" stopOpacity="0" />
         </radialGradient>
@@ -39,7 +39,7 @@ function CruzVis() {
       </g>
       {nodes.map(([x, y, l]) => (
         <g key={l}>
-          <circle cx={x} cy={y} r="18" fill="url(#cruzGlow)" opacity="0.4" />
+          <circle cx={x} cy={y} r="18" fill="url(#networkGlow)" opacity="0.4" />
           <circle cx={x} cy={y} r="10" fill="var(--bg-2)" stroke="var(--accent)" strokeWidth="1" />
           <text x={x} y={y + 3} textAnchor="middle" fontSize="7" fill="var(--accent)" fontFamily="JetBrains Mono">
             {l}
@@ -126,64 +126,83 @@ function AgVis() {
   );
 }
 
+function Phone({ src, alt }: { src: string; alt: string }) {
+  return (
+    <div className="fv-phone">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={src} alt={alt} loading="lazy" />
+    </div>
+  );
+}
+
+function ScreenAndPhone(props: {
+  screen: string;
+  screenAlt: string;
+  phone: string;
+  phoneAlt: string;
+}) {
+  return (
+    <div className="fv fv-duo">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img className="fv-screen" src={props.screen} alt={props.screenAlt} loading="lazy" />
+      <Phone src={props.phone} alt={props.phoneAlt} />
+    </div>
+  );
+}
+
 export function FeaturedVisual({ kind }: { kind: FeaturedKind }) {
-  if (kind === "tether") {
+  if (kind === "hopechest") {
     return (
-      <div className="fv fv-tether">
-        <div className="fv-journal">
-          <div className="fv-page fv-page-a">
-            <div className="fv-date">MON 04.23</div>
-            <div className="fv-prompt">What surprised you today?</div>
-            <div className="fv-scribble">
-              <span></span>
-              <span></span>
-              <span></span>
-            </div>
-          </div>
-          <div className="fv-spine"></div>
-          <div className="fv-page fv-page-b">
-            <div className="fv-date">MON 04.23</div>
-            <div className="fv-prompt">What surprised you today?</div>
-            <div className="fv-scribble">
-              <span></span>
-              <span></span>
-            </div>
-          </div>
-        </div>
-        <div className="fv-lock">unlocked together</div>
+      <div className="fv fv-phones">
+        <Phone
+          src="/shots/hopechest-sealed.webp"
+          alt="Hopechest app: today's question, with one answer sealed until the other person writes"
+        />
+        <Phone
+          src="/shots/hopechest-opened.webp"
+          alt="Hopechest app: two answers opened together"
+        />
       </div>
     );
   }
   if (kind === "clear") {
     return (
-      <div className="fv fv-clear">
-        <div className="fv-report">
-          <div className="fv-report-head">
-            <div className="fv-chip">LIC 624</div>
-            <div className="fv-status">
-              <span className="fv-dot"></span>reviewing
-            </div>
-          </div>
-          <div className="fv-lines">
-            <div className="fv-line w1"></div>
-            <div className="fv-line w2 flagged">
-              <span className="fv-flag">liability phrasing</span>
-            </div>
-            <div className="fv-line w3"></div>
-            <div className="fv-line w2"></div>
-          </div>
-          <div className="fv-meta">
-            <span>AI review</span>
-            <span className="fv-ok">✓ ready to submit</span>
+      <ScreenAndPhone
+        screen="/shots/clearreport-review.webp"
+        screenAlt="ClearReport on the web: AI review of an incident report"
+        phone="/shots/clearreport-phone.webp"
+        phoneAlt="ClearReport on a phone: choosing which state form to start"
+      />
+    );
+  }
+  if (kind === "mutiny") {
+    return (
+      <ScreenAndPhone
+        screen="/shots/mutiny-tv.webp"
+        screenAlt="Mutiny on a TV: the plank vote, with two players named"
+        phone="/shots/mutiny-phone.webp"
+        phoneAlt="Mutiny on a player's phone: choosing who walks the plank"
+      />
+    );
+  }
+  if (kind === "write") {
+    return (
+      <div className="fv fv-write" aria-hidden="true">
+        <div className="fv-editor">
+          <div className="fv-date">THIS WEEK&apos;S PIECE</div>
+          <div className="fv-draft">
+            The words used to come easier. They can again.
+            <span className="fv-caret"></span>
           </div>
         </div>
+        <div className="fv-lock">written by you</div>
       </div>
     );
   }
-  if (kind === "cruz") {
+  if (kind === "network") {
     return (
-      <div className="fv fv-cruz">
-        <CruzVis />
+      <div className="fv fv-network">
+        <NetworkVis />
       </div>
     );
   }
