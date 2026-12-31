@@ -20,12 +20,12 @@ export const EXPERIENCE: Experience[] = [
   },
   {
     date: "Dec 2025 — Now",
-    role: "Founder",
+    role: "Co-founder",
     company: "Skdaddle LLC",
     type: "Software company · Web + Mobile",
     current: true,
     desc: "The company behind Hopechest, ClearReport, and Mutiny, all live on the web, iPhone, and Android, and the upcoming Just Write.",
-    tags: ["Founder", "Product", "Web", "iOS", "Android"],
+    tags: ["Co-founder", "Product", "Web", "iOS", "Android"],
   },
   {
     date: "Jan 2025 — Now",
