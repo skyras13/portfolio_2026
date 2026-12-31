@@ -1187,6 +1187,28 @@ img { max-width: 100%; display: block; }
 .fv-ag { width: 100%; display: flex; justify-content: center; align-items: center; }
 .fv-ag .ag-vis { width: 100%; max-width: 320px; height: auto; }
 
+/* Case studies */
+.case-studies { margin-bottom: 120px; }
+.case-studies .other-head { margin-top: 0; }
+.case-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.case-card {
+  padding: 36px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: linear-gradient(140deg, rgba(111,208,232,0.04), rgba(17,26,50,0.7));
+}
+.case-title {
+  font-family: var(--font-grotesk), 'Space Grotesk', sans-serif;
+  font-size: 28px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin: 14px 0 16px;
+}
+.case-desc { font-size: 16px; line-height: 1.65; color: var(--text-dim); margin: 0; }
+@media (max-width: 960px) { .case-grid { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .case-card { padding: 26px 22px; } }
+
 /* Other list */
 .other-head {
   display: flex;

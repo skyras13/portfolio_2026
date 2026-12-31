@@ -1,6 +1,6 @@
 import { PageHeader } from "@/components/PageHeader";
 import { FeaturedVisual } from "@/components/FeaturedVisual";
-import { FEATURED, GAMES, OTHER, type Other } from "@/lib/content";
+import { CASE_STUDIES, FEATURED, GAMES, OTHER, type Other } from "@/lib/content";
 
 export const metadata = { title: "Projects — Skyler Rasmussen" };
 
@@ -57,6 +57,23 @@ export default function ProjectsPage() {
           }
           sub="An AI-native networking platform I lead at Dorado. Three live products I co-own at Skdaddle LLC, each with iPhone and Android apps, plus a fourth on the way. Contract work in ag-tech, ed-tech, and tourism, and three games in development."
         />
+
+        <section className="case-studies" aria-label="Case studies">
+          <div className="other-head">
+            <div className="other-head-line"></div>
+            <div className="other-head-title">Case studies</div>
+            <div className="other-head-line"></div>
+          </div>
+          <div className="case-grid">
+            {CASE_STUDIES.map((c) => (
+              <article key={c.title} className="case-card">
+                <div className="other-cat">{c.category}</div>
+                <h2 className="case-title">{c.title}</h2>
+                <p className="case-desc">{c.desc}</p>
+              </article>
+            ))}
+          </div>
+        </section>
 
         <div className="featured-stack">
           {FEATURED.map((p, i) => (
