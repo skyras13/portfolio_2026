@@ -207,8 +207,8 @@ export function Hero() {
           Five years of shipping across{" "}
           <strong>hospitality</strong>,{" "}
           <strong>ed-tech</strong>, <strong>ag-tech</strong>, and{" "}
-          <strong>networking + AI infrastructure</strong>. Mobile apps, enterprise platforms,
-          AI systems — I build software that earns its place in production.
+          <strong>networking + AI infrastructure</strong>. I build agent
+          systems that ship software, and I modernize the legacy systems businesses depend on.
         </p>
         <div className="hero-ctas">
           <Link className="btn btn-primary" href="/projects">

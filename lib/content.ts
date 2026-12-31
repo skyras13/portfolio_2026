@@ -234,6 +234,25 @@ export const GAMES: Other[] = [
   },
 ];
 
+export type CaseStudy = {
+  category: string;
+  title: string;
+  desc: string;
+};
+
+export const CASE_STUDIES: CaseStudy[] = [
+  {
+    category: "AI platform engineering",
+    title: "Autonomous software delivery platform",
+    desc: "I designed and built an internal platform where a lead AI agent coordinates a team of specialized agents across building, testing, QA, and deployment. The agents work with the team in Slack, asking for clarification and taking direction as they go, so people stay in control while the work keeps moving.",
+  },
+  {
+    category: "Legacy modernization",
+    title: "Modernizing a 30‑year‑old enterprise product",
+    desc: "I rebuilt a long-running enterprise software product as a modern application, migrating a codebase with three decades of business logic behind it. The work meant understanding how the old system really behaved, deciding what to carry forward, and delivering a full replacement.",
+  },
+];
+
 export const HATS: ReadonlyArray<[string, string]> = [
   ["Full-stack development", "Front to back. Whatever the job needs."],
   ["Lead engineer + team lead", "Leading distributed teams across products and time zones."],
