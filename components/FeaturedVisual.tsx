@@ -180,6 +180,35 @@ export function FeaturedVisual({ kind }: { kind: FeaturedKind }) {
       </div>
     );
   }
+  if (kind === "mutiny") {
+    return (
+      <div className="fv fv-mutiny" aria-hidden="true">
+        <div className="fv-cards">
+          <div className="fv-card">?</div>
+          <div className="fv-card fv-card-up">
+            <span className="fv-card-role">Captain</span>
+            <span className="fv-card-note">vote counts twice</span>
+          </div>
+          <div className="fv-card">?</div>
+        </div>
+        <div className="fv-lock">someone aboard is lying</div>
+      </div>
+    );
+  }
+  if (kind === "write") {
+    return (
+      <div className="fv fv-write" aria-hidden="true">
+        <div className="fv-editor">
+          <div className="fv-date">THIS WEEK&apos;S PIECE</div>
+          <div className="fv-draft">
+            The words used to come easier. They can again.
+            <span className="fv-caret"></span>
+          </div>
+        </div>
+        <div className="fv-lock">written by you</div>
+      </div>
+    );
+  }
   if (kind === "cruz") {
     return (
       <div className="fv fv-cruz">

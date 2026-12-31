@@ -34,6 +34,12 @@ export default function ContactPage() {
             <a href="https://clearreport.skdaddle.com" target="_blank" rel="noreferrer">
               clearreport.skdaddle.com
             </a>
+            <a href="https://mutiny.skdaddle.com" target="_blank" rel="noreferrer">
+              mutiny.skdaddle.com
+            </a>
+            <a href="https://justwrite.skdaddle.com" target="_blank" rel="noreferrer">
+              justwrite.skdaddle.com
+            </a>
           </div>
         </div>
         <div className="footer">

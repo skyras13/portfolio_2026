@@ -53,7 +53,7 @@ export const EXPERIENCE: Experience[] = [
   },
 ];
 
-export type FeaturedKind = "tether" | "clear" | "cruz" | "ag";
+export type FeaturedKind = "tether" | "clear" | "mutiny" | "write" | "cruz" | "ag";
 
 export type Featured = {
   kind: FeaturedKind;
@@ -92,6 +92,30 @@ export const FEATURED: Featured[] = [
     role: "Co-founder · Full-stack build",
     link: "clearreport.skdaddle.com",
     href: "https://clearreport.skdaddle.com",
+  },
+  {
+    kind: "mutiny",
+    group: "skdaddle",
+    category: "Party game · Web + Mobile",
+    title: "Mutiny",
+    tagline: "A party game of hidden traitors on the high seas.",
+    desc: "Social deduction for 6–16 players in one room. The TV is the ship, and every phone is a secret hand of cards. Mutineers plot at night; by day the crew argues, accuses, and votes someone off the plank. 24 roles, seven play packs, and guests always join free.",
+    stack: ["Next.js", "Supabase", "Realtime", "iOS", "Android"],
+    role: "Co-founder · Full-stack build",
+    link: "mutiny.skdaddle.com",
+    href: "https://mutiny.skdaddle.com",
+  },
+  {
+    kind: "write",
+    group: "skdaddle",
+    category: "Ed-tech · Waitlist open",
+    title: "Just Write",
+    tagline: "A writing gym for your own words.",
+    desc: "Five-minute lessons and one longer piece a week that you write yourself, for people who feel AI is making them weaker writers. The core promise: AI never writes, rewrites, or completes your text. Not open yet — the waitlist is.",
+    stack: ["Next.js", "TypeScript", "Ed-tech"],
+    role: "Co-founder · Full-stack build",
+    link: "justwrite.skdaddle.com",
+    href: "https://justwrite.skdaddle.com",
   },
   {
     kind: "cruz",
@@ -166,13 +190,40 @@ export const OTHER: Other[] = [
   },
 ];
 
+export const GAMES: Other[] = [
+  {
+    category: "Story + strategy · iOS",
+    title: "Oar & Omen",
+    desc: "A funny game of hard choices after the fall of Troy. Get four officers, forty men, and one ambitious goat home across the Aegean in voyages of about ten minutes.",
+    stack: ["Godot", "GDScript", "Ink"],
+    role: "In development",
+    link: "In development",
+  },
+  {
+    category: "Found-phone mystery · iOS",
+    title: "Dead Signal: Rushville",
+    desc: "A podcaster vanished during a 14-second, town-wide TV blackout, and you have her phone. Work through the evidence alone or with a friend over SharePlay.",
+    stack: ["Swift", "SwiftUI", "SharePlay"],
+    role: "In development",
+    link: "In development",
+  },
+  {
+    category: "Horde-survival roguelite · iOS",
+    title: "Prompt Rot",
+    desc: "A one-thumb satire of unchecked AI code slop. Hold the staging server for 12 minutes, draft plain-English upgrades, and survive the Friday 5:00 PM production deploy.",
+    stack: ["Godot", "GDScript"],
+    role: "In development",
+    link: "In development",
+  },
+];
+
 export const HATS: ReadonlyArray<[string, string]> = [
   ["Full-stack development", "Front to back. Whatever the job needs."],
   ["Team lead", "Leading distributed teams across products and time zones."],
   ["Mobile apps", "Shipped consumer apps used by thousands daily."],
   ["Product management", "Budget, hiring, and roadmap across international teams."],
-  ["SaaS operator", "Co-owner of skdaddle — two live products, more in build."],
-  ["AI + LLM systems", "MCP-based systems in production."],
+  ["SaaS operator", "Co-owner of skdaddle — three live products, more in build."],
+  ["AI platform engineering", "LLM and MCP-based systems in production."],
   ["Networking", "Enterprise network management. Becoming deeply fluent."],
   ["Generalist", "New domain? Give me two weeks."],
 ];

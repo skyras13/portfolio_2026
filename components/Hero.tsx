@@ -202,8 +202,8 @@ export function Hero() {
           one system at a time.
         </h1>
         <p className="hero-sub">
-          I&apos;m <strong>Skyler Rasmussen</strong> — full-stack developer, team lead, and
-          SaaS operator. Five years of shipping across <strong>hospitality</strong>,{" "}
+          I&apos;m <strong>Skyler Rasmussen</strong> — full-stack developer,{" "}
+          <strong>AI platform engineer</strong>, team lead, and SaaS operator. Five years of shipping across <strong>hospitality</strong>,{" "}
           <strong>ed-tech</strong>, <strong>ag-tech</strong>, and{" "}
           <strong>networking + AI infrastructure</strong>. Mobile apps, enterprise platforms,
           AI systems — I build software that earns its place in production.

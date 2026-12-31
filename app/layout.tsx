@@ -25,9 +25,9 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Skyler Rasmussen — Software Developer",
+  title: "Skyler Rasmussen — Software Developer & AI Platform Engineer",
   description:
-    "Software developer across hospitality tech, ed-tech, ag-tech, and networking + AI infrastructure. Lead dev at Dorado Software. Co-founder of skdaddle.",
+    "Software developer and AI platform engineer across hospitality tech, ed-tech, ag-tech, and networking + AI infrastructure. Lead dev at Dorado Software. Co-founder of skdaddle.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

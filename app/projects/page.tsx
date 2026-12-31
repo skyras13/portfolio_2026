@@ -1,8 +1,48 @@
 import { PageHeader } from "@/components/PageHeader";
 import { FeaturedVisual } from "@/components/FeaturedVisual";
-import { FEATURED, OTHER } from "@/lib/content";
+import { FEATURED, GAMES, OTHER, type Other } from "@/lib/content";
 
 export const metadata = { title: "Projects — Skyler Rasmussen" };
+
+function OtherList({ items }: { items: Other[] }) {
+  return (
+    <div className="other-list">
+      {items.map((p) => {
+        const content = (
+          <>
+            <div className="other-cat">{p.category}</div>
+            <div className="other-body">
+              <div className="other-title">{p.title}</div>
+              <div className="other-desc">{p.desc}</div>
+            </div>
+            <div className="other-stack">
+              {p.stack.slice(0, 3).map((s) => (
+                <span key={s}>{s}</span>
+              ))}
+            </div>
+            <div className="other-role">{p.role}</div>
+            <div className="other-arrow">{p.href ? "↗" : "•"}</div>
+          </>
+        );
+        return p.href ? (
+          <a
+            key={p.title}
+            className="other-item"
+            href={p.href}
+            target="_blank"
+            rel="noreferrer"
+          >
+            {content}
+          </a>
+        ) : (
+          <div key={p.title} className="other-item">
+            {content}
+          </div>
+        );
+      })}
+    </div>
+  );
+}
 
 export default function ProjectsPage() {
   return (
@@ -15,7 +55,7 @@ export default function ProjectsPage() {
               Products &amp; <em>platforms</em>.
             </>
           }
-          sub="Two live SaaS products I co-own at skdaddle. An AI-native networking platform I lead at Dorado. Plus contract work in ag-tech, ed-tech, and tourism."
+          sub="Three live products I co-own at skdaddle, with a fourth on the way and three games in development. An AI-native networking platform I lead at Dorado. Plus contract work in ag-tech, ed-tech, and tourism."
         />
 
         <div className="featured-stack">
@@ -56,45 +96,19 @@ export default function ProjectsPage() {
 
         <div className="other-head">
           <div className="other-head-line"></div>
+          <div className="other-head-title">Games in development</div>
+          <div className="other-head-line"></div>
+        </div>
+
+        <OtherList items={GAMES} />
+
+        <div className="other-head">
+          <div className="other-head-line"></div>
           <div className="other-head-title">Selected additional work</div>
           <div className="other-head-line"></div>
         </div>
 
-        <div className="other-list">
-          {OTHER.map((p) => {
-            const content = (
-              <>
-                <div className="other-cat">{p.category}</div>
-                <div className="other-body">
-                  <div className="other-title">{p.title}</div>
-                  <div className="other-desc">{p.desc}</div>
-                </div>
-                <div className="other-stack">
-                  {p.stack.slice(0, 3).map((s) => (
-                    <span key={s}>{s}</span>
-                  ))}
-                </div>
-                <div className="other-role">{p.role}</div>
-                <div className="other-arrow">{p.href ? "↗" : "•"}</div>
-              </>
-            );
-            return p.href ? (
-              <a
-                key={p.title}
-                className="other-item"
-                href={p.href}
-                target="_blank"
-                rel="noreferrer"
-              >
-                {content}
-              </a>
-            ) : (
-              <div key={p.title} className="other-item">
-                {content}
-              </div>
-            );
-          })}
-        </div>
+        <OtherList items={OTHER} />
       </div>
     </div>
   );
