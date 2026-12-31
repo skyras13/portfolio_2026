@@ -55,7 +55,7 @@ export default function ProjectsPage() {
               Products &amp; <em>platforms</em>.
             </>
           }
-          sub="Three live products I co-own at Skdaddle LLC, each with iPhone and Android apps, plus a fourth on the way and three games in development. An AI-native networking platform I lead at Dorado. Plus contract work in ag-tech, ed-tech, and tourism."
+          sub="An AI-native networking platform I lead at Dorado. Three live products I co-own at Skdaddle LLC, each with iPhone and Android apps, plus a fourth on the way. Contract work in ag-tech, ed-tech, and tourism, and three games in development."
         />
 
         <div className="featured-stack">
@@ -120,19 +120,19 @@ export default function ProjectsPage() {
 
         <div className="other-head">
           <div className="other-head-line"></div>
-          <div className="other-head-title">Games in development</div>
-          <div className="other-head-line"></div>
-        </div>
-
-        <OtherList items={GAMES} />
-
-        <div className="other-head">
-          <div className="other-head-line"></div>
           <div className="other-head-title">Selected additional work</div>
           <div className="other-head-line"></div>
         </div>
 
         <OtherList items={OTHER} />
+
+        <div className="other-head">
+          <div className="other-head-line"></div>
+          <div className="other-head-title">Games in development</div>
+          <div className="other-head-line"></div>
+        </div>
+
+        <OtherList items={GAMES} />
       </div>
     </div>
   );

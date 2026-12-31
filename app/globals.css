@@ -684,13 +684,16 @@ img { max-width: 100%; display: block; }
   border-radius: 999px;
   transition: all 0.3s;
   position: relative;
-  margin-bottom: 32px;
   cursor: pointer;
 }
 .contact-email:hover {
   border-color: var(--accent);
   color: var(--accent);
   box-shadow: 0 0 40px var(--accent-glow);
+}
+.contact-email-row {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px;
+  margin-bottom: 32px;
 }
 .contact-links {
   display: flex; gap: 24px; flex-wrap: wrap;
@@ -1290,8 +1293,9 @@ img { max-width: 100%; display: block; }
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
   .off-clock { grid-template-columns: 1fr; gap: 24px; padding: 48px 0; }
   .page-body { padding: 120px 0 80px; }
-  .hero-content { padding-top: 120px; padding-bottom: 60px; }
-  .hero-meta { position: static; margin-top: 40px; flex-direction: column; align-items: flex-start; gap: 14px; }
+  .hero { flex-direction: column; justify-content: center; }
+  .container.hero-content { padding-top: 120px; padding-bottom: 60px; }
+  .hero-meta { position: static; width: 100%; padding-bottom: 40px; flex-direction: column; align-items: flex-start; gap: 14px; }
   .hero-scroll { flex-direction: row; align-items: center; }
   .hero-scroll .line { width: 24px; height: 1px; }
   .featured-foot { flex-direction: column; align-items: flex-start; }
@@ -1304,7 +1308,7 @@ img { max-width: 100%; display: block; }
 }
 
 @media (max-width: 600px) {
-  .container { padding: 0 20px; }
+  .container { padding-left: 20px; padding-right: 20px; }
   .other-head { margin: 90px 0 30px; }
   .other-item { padding: 18px 0; }
   .featured-stack { gap: 72px; }

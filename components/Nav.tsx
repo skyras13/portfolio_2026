@@ -46,7 +46,7 @@ export function Nav() {
           </span>
           <div className="nav-brand-text">
             <span className="nav-brand-name">Skyler Rasmussen</span>
-            <span className="nav-brand-role">Software Developer · AI Platform Engineer</span>
+            <span className="nav-brand-role">Lead Engineer · AI Platforms</span>
           </div>
         </Link>
         <div className="nav-links">
