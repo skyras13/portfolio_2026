@@ -17,7 +17,7 @@ export default function ContactPage() {
         />
         <div className="contact-inner">
           <p className="contact-lead">
-            Full-time roles, contracts under skdaddle, or a conversation about AI + networking —
+            Full-time roles, contracts under Skdaddle LLC, or a conversation about AI + networking —
             I read every email.
           </p>
           <ContactEmail />

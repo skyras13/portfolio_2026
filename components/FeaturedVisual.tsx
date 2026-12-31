@@ -1,6 +1,6 @@
 import type { FeaturedKind } from "@/lib/content";
 
-function CruzVis() {
+function NetworkVis() {
   const nodes: ReadonlyArray<[number, number, string]> = [
     [120, 30, "LLM"],
     [50, 90, "MCP"],
@@ -11,9 +11,9 @@ function CruzVis() {
     [120, 180, "UI"],
   ];
   return (
-    <svg className="cruz-vis" viewBox="0 0 240 200" fill="none" aria-hidden="true">
+    <svg className="network-vis" viewBox="0 0 240 200" fill="none" aria-hidden="true">
       <defs>
-        <radialGradient id="cruzGlow" cx="50%" cy="50%" r="50%">
+        <radialGradient id="networkGlow" cx="50%" cy="50%" r="50%">
           <stop offset="0%" stopColor="var(--accent)" stopOpacity="0.6" />
           <stop offset="100%" stopColor="var(--accent)" stopOpacity="0" />
         </radialGradient>
@@ -39,7 +39,7 @@ function CruzVis() {
       </g>
       {nodes.map(([x, y, l]) => (
         <g key={l}>
-          <circle cx={x} cy={y} r="18" fill="url(#cruzGlow)" opacity="0.4" />
+          <circle cx={x} cy={y} r="18" fill="url(#networkGlow)" opacity="0.4" />
           <circle cx={x} cy={y} r="10" fill="var(--bg-2)" stroke="var(--accent)" strokeWidth="1" />
           <text x={x} y={y + 3} textAnchor="middle" fontSize="7" fill="var(--accent)" fontFamily="JetBrains Mono">
             {l}
@@ -199,10 +199,10 @@ export function FeaturedVisual({ kind }: { kind: FeaturedKind }) {
       </div>
     );
   }
-  if (kind === "cruz") {
+  if (kind === "network") {
     return (
-      <div className="fv fv-cruz">
-        <CruzVis />
+      <div className="fv fv-network">
+        <NetworkVis />
       </div>
     );
   }

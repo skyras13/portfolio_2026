@@ -1176,9 +1176,9 @@ img { max-width: 100%; display: block; }
   animation: pulse 1.2s ease-in-out infinite;
 }
 
-/* Cruz visual */
-.fv-cruz { width: 100%; display: flex; justify-content: center; align-items: center; }
-.fv-cruz .cruz-vis { width: 100%; max-width: 300px; height: auto; opacity: 1; }
+/* Network visual */
+.fv-network { width: 100%; display: flex; justify-content: center; align-items: center; }
+.fv-network .network-vis { width: 100%; max-width: 300px; height: auto; opacity: 1; }
 
 /* Ag Genius visual */
 .fv-ag { width: 100%; display: flex; justify-content: center; align-items: center; }

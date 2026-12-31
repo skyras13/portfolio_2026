@@ -28,6 +28,15 @@ export const EXPERIENCE: Experience[] = [
     tags: ["Next.js", "Supabase", "Clerk", "Resend", "Vercel", "Hyperspectral", "Drones", "AI"],
   },
   {
+    date: "Ongoing",
+    role: "Co-founder",
+    company: "Skdaddle LLC",
+    type: "Software company · Web + Mobile",
+    current: true,
+    desc: "The company behind Hopechest, ClearReport, and Mutiny, all live on the web, iPhone, and Android, and the upcoming Just Write.",
+    tags: ["Founder", "Product", "Web", "iOS", "Android"],
+  },
+  {
     date: "Jul 2023 — Oct 2025",
     role: "Full Stack Developer",
     company: "Cidi Labs",
@@ -53,7 +62,7 @@ export const EXPERIENCE: Experience[] = [
   },
 ];
 
-export type FeaturedKind = "hopechest" | "clear" | "mutiny" | "write" | "cruz" | "ag";
+export type FeaturedKind = "hopechest" | "clear" | "mutiny" | "write" | "network" | "ag";
 
 export type Featured = {
   kind: FeaturedKind;
@@ -126,7 +135,7 @@ export const FEATURED: Featured[] = [
     href: "https://justwrite.skdaddle.com",
   },
   {
-    kind: "cruz",
+    kind: "network",
     group: "dorado",
     category: "Networking + AI · Enterprise",
     title: "AI Network Management",
@@ -227,10 +236,10 @@ export const GAMES: Other[] = [
 
 export const HATS: ReadonlyArray<[string, string]> = [
   ["Full-stack development", "Front to back. Whatever the job needs."],
-  ["Team lead", "Leading distributed teams across products and time zones."],
+  ["Lead engineer + team lead", "Leading distributed teams across products and time zones."],
   ["Mobile apps", "Three products live on iPhone and Android. Shipped consumer apps used by thousands daily."],
   ["Product management", "Budget, hiring, and roadmap across international teams."],
-  ["SaaS operator", "Co-owner of skdaddle — three live products, more in build."],
+  ["SaaS operator", "Co-owner of Skdaddle LLC — three live products, more in build."],
   ["AI platform engineering", "LLM and MCP-based systems in production."],
   ["Networking", "Enterprise network management. Becoming deeply fluent."],
   ["Generalist", "New domain? Give me two weeks."],

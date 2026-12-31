@@ -23,9 +23,10 @@ export default function AboutPage() {
               I&apos;m a <strong>software developer</strong> and{" "}
               <strong>AI platform engineer</strong> based in{" "}
               <strong>Saratoga Springs, Utah</strong>{" "}
-              who wears a lot of hats well. I&apos;ve
+              who works as a <strong>lead engineer</strong> and <strong>team lead</strong>{" "}
+              and wears a lot of hats well. I&apos;ve
               shipped <strong>mobile apps</strong>, led teams, built full-stack systems,
-              managed product, and now co-own a <strong>SaaS studio</strong> alongside a day
+              managed product, and now co-own a <strong>software company</strong> alongside a day
               job in networking and AI.
             </p>
             <p>
@@ -37,7 +38,7 @@ export default function AboutPage() {
             <p>
               Day job: <strong>Lead Developer at Dorado Software</strong>, where I&apos;m the
               primary contributor on an MCP-based AI tool for network and data-center
-              management. Side gig: I co-run <strong>skdaddle</strong>, the LLC behind{" "}
+              management. Side gig: I co-run <strong>Skdaddle LLC</strong>, the company behind{" "}
               <strong>Hopechest</strong>, <strong>ClearReport</strong>, <strong>Mutiny</strong>, and the
               upcoming <strong>Just Write</strong>. I also contract for{" "}
               <strong>Ag Genius</strong> on drone imaging + AI crop insights.
