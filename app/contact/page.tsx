@@ -22,6 +22,9 @@ export default function ContactPage() {
           </p>
           <ContactEmail />
           <div className="contact-links">
+            <a href="https://www.linkedin.com/in/skyler-rasmussen13/" target="_blank" rel="noreferrer">
+              linkedin.com/in/skyler-rasmussen13
+            </a>
             <a href="https://github.com/skyras13" target="_blank" rel="noreferrer">
               github.com/skyras13
             </a>

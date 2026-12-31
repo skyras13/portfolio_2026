@@ -218,6 +218,9 @@ export function Hero() {
           <Link className="btn btn-ghost" href="/contact">
             Get in touch
           </Link>
+          <a className="btn btn-ghost" href="https://www.linkedin.com/in/skyler-rasmussen13/" target="_blank" rel="noreferrer">
+            LinkedIn ↗
+          </a>
         </div>
       </div>
       <div className="container hero-meta">
