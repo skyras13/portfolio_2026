@@ -19,6 +19,15 @@ export const EXPERIENCE: Experience[] = [
     tags: ["Network Management", "Orchestration", "AI", "MCP", "Team Lead"],
   },
   {
+    date: "Dec 2025 — Now",
+    role: "Founder",
+    company: "Skdaddle LLC",
+    type: "Software company · Web + Mobile",
+    current: true,
+    desc: "The company behind Hopechest, ClearReport, and Mutiny, all live on the web, iPhone, and Android, and the upcoming Just Write.",
+    tags: ["Founder", "Product", "Web", "iOS", "Android"],
+  },
+  {
     date: "Jan 2025 — Now",
     role: "Senior Software Developer",
     company: "Ag Genius",
@@ -26,15 +35,6 @@ export const EXPERIENCE: Experience[] = [
     current: true,
     desc: "Building the Ag Genius platform — three connected apps (app.ag-genius.com, admin.ag-genius.com, commodities.ag-genius.com) for farmers to schedule drone flyovers, process hyperspectral imagery, and surface AI-driven crop-health insights. Modern Next.js + Supabase + Clerk + Resend + Vercel stack.",
     tags: ["Next.js", "Supabase", "Clerk", "Resend", "Vercel", "Hyperspectral", "Drones", "AI"],
-  },
-  {
-    date: "Ongoing",
-    role: "Co-founder",
-    company: "Skdaddle LLC",
-    type: "Software company · Web + Mobile",
-    current: true,
-    desc: "The company behind Hopechest, ClearReport, and Mutiny, all live on the web, iPhone, and Android, and the upcoming Just Write.",
-    tags: ["Founder", "Product", "Web", "iOS", "Android"],
   },
   {
     date: "Jul 2023 — Oct 2025",
