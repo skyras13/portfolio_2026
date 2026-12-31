@@ -126,73 +126,63 @@ function AgVis() {
   );
 }
 
+function Phone({ src, alt }: { src: string; alt: string }) {
+  return (
+    <div className="fv-phone">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={src} alt={alt} loading="lazy" />
+    </div>
+  );
+}
+
+function ScreenAndPhone(props: {
+  screen: string;
+  screenAlt: string;
+  phone: string;
+  phoneAlt: string;
+}) {
+  return (
+    <div className="fv fv-duo">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img className="fv-screen" src={props.screen} alt={props.screenAlt} loading="lazy" />
+      <Phone src={props.phone} alt={props.phoneAlt} />
+    </div>
+  );
+}
+
 export function FeaturedVisual({ kind }: { kind: FeaturedKind }) {
-  if (kind === "tether") {
+  if (kind === "hopechest") {
     return (
-      <div className="fv fv-tether">
-        <div className="fv-journal">
-          <div className="fv-page fv-page-a">
-            <div className="fv-date">MON 04.23</div>
-            <div className="fv-prompt">What surprised you today?</div>
-            <div className="fv-scribble">
-              <span></span>
-              <span></span>
-              <span></span>
-            </div>
-          </div>
-          <div className="fv-spine"></div>
-          <div className="fv-page fv-page-b">
-            <div className="fv-date">MON 04.23</div>
-            <div className="fv-prompt">What surprised you today?</div>
-            <div className="fv-scribble">
-              <span></span>
-              <span></span>
-            </div>
-          </div>
-        </div>
-        <div className="fv-lock">unlocked together</div>
+      <div className="fv fv-phones">
+        <Phone
+          src="/shots/hopechest-sealed.webp"
+          alt="Hopechest app: today's question, with one answer sealed until the other person writes"
+        />
+        <Phone
+          src="/shots/hopechest-opened.webp"
+          alt="Hopechest app: two answers opened together"
+        />
       </div>
     );
   }
   if (kind === "clear") {
     return (
-      <div className="fv fv-clear">
-        <div className="fv-report">
-          <div className="fv-report-head">
-            <div className="fv-chip">LIC 624</div>
-            <div className="fv-status">
-              <span className="fv-dot"></span>reviewing
-            </div>
-          </div>
-          <div className="fv-lines">
-            <div className="fv-line w1"></div>
-            <div className="fv-line w2 flagged">
-              <span className="fv-flag">liability phrasing</span>
-            </div>
-            <div className="fv-line w3"></div>
-            <div className="fv-line w2"></div>
-          </div>
-          <div className="fv-meta">
-            <span>AI review</span>
-            <span className="fv-ok">✓ ready to submit</span>
-          </div>
-        </div>
-      </div>
+      <ScreenAndPhone
+        screen="/shots/clearreport-review.webp"
+        screenAlt="ClearReport on the web: AI review of an incident report"
+        phone="/shots/clearreport-phone.webp"
+        phoneAlt="ClearReport on a phone: choosing which state form to start"
+      />
     );
   }
   if (kind === "mutiny") {
     return (
-      <div className="fv fv-mutiny" aria-hidden="true">
-        <div className="fv-cards">
-          <div className="fv-card">?</div>
-          <div className="fv-card fv-card-up">
-            <span className="fv-card-role">Captain</span>
-            <span className="fv-card-note">vote counts twice</span>
-          </div>
-          <div className="fv-card">?</div>
-        </div>
-        <div className="fv-lock">someone aboard is lying</div>
-      </div>
+      <ScreenAndPhone
+        screen="/shots/mutiny-tv.webp"
+        screenAlt="Mutiny on a TV: the plank vote, with two players named"
+        phone="/shots/mutiny-phone.webp"
+        phoneAlt="Mutiny on a player's phone: choosing who walks the plank"
+      />
     );
   }
   if (kind === "write") {

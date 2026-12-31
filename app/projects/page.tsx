@@ -55,7 +55,7 @@ export default function ProjectsPage() {
               Products &amp; <em>platforms</em>.
             </>
           }
-          sub="Three live products I co-own at skdaddle, with a fourth on the way and three games in development. An AI-native networking platform I lead at Dorado. Plus contract work in ag-tech, ed-tech, and tourism."
+          sub="Three live products I co-own at skdaddle, each with iPhone and Android apps, plus a fourth on the way and three games in development. An AI-native networking platform I lead at Dorado. Plus contract work in ag-tech, ed-tech, and tourism."
         />
 
         <div className="featured-stack">
@@ -76,6 +76,30 @@ export default function ProjectsPage() {
                     </span>
                   ))}
                 </div>
+                {(p.ios || p.android) && (
+                  <div className="featured-apps">
+                    {p.ios && (
+                      <a
+                        href={p.ios}
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label={`${p.title} for iPhone on the App Store`}
+                      >
+                        iPhone app ↗
+                      </a>
+                    )}
+                    {p.android && (
+                      <a
+                        href={p.android}
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label={`${p.title} for Android on Google Play`}
+                      >
+                        Android app ↗
+                      </a>
+                    )}
+                  </div>
+                )}
                 <div className="featured-foot">
                   <div className="featured-role">{p.role}</div>
                   {p.href ? (

@@ -53,7 +53,7 @@ export const EXPERIENCE: Experience[] = [
   },
 ];
 
-export type FeaturedKind = "tether" | "clear" | "mutiny" | "write" | "cruz" | "ag";
+export type FeaturedKind = "hopechest" | "clear" | "mutiny" | "write" | "cruz" | "ag";
 
 export type Featured = {
   kind: FeaturedKind;
@@ -66,32 +66,38 @@ export type Featured = {
   role: string;
   link: string;
   href?: string;
+  ios?: string;
+  android?: string;
 };
 
 export const FEATURED: Featured[] = [
   {
-    kind: "tether",
+    kind: "hopechest",
     group: "skdaddle",
-    category: "SaaS · B2C",
-    title: "Tether",
-    tagline: "A slow, shared journal for two.",
-    desc: "Couples and families write alone each day, then unlock each other's answers side-by-side. Hand-written prompts — no AI filler — designed to surface the small things that usually go unsaid. Private by default; exportable as a bound book.",
-    stack: ["Next.js", "Full-stack", "SaaS"],
+    category: "SaaS · Web + Mobile",
+    title: "Hopechest",
+    tagline: "Write it alone. Open it together.",
+    desc: "A shared journal for couples, families, or just you. One question arrives each day, and every answer stays sealed until everyone has written theirs. Then they all open at once. After 90 days, the opened answers become an album you can keep.",
+    stack: ["Next.js", "iOS", "Android", "SaaS"],
     role: "Co-founder · Full-stack build",
-    link: "tether.skdaddle.com",
-    href: "https://tether.skdaddle.com",
+    link: "hopechest.app",
+    href: "https://hopechest.app",
+    ios: "https://apps.apple.com/app/id6805715119",
+    android: "https://play.google.com/store/apps/details?id=com.skdaddle.tether",
   },
   {
     kind: "clear",
     group: "skdaddle",
-    category: "SaaS · B2B Healthcare",
-    title: "Clear Report",
-    tagline: "Incident reporting for California assisted-living facilities.",
-    desc: "AI reviews every incident report for liability language before it leaves the building. Guides CNAs through LIC 624, LIC 624A, and SOC 341 wizards. Compliance deadline tracking, multi-facility admin, role-based workflows.",
-    stack: ["AI Review", "Healthcare", "Compliance"],
+    category: "SaaS · B2B Healthcare · Web + Mobile",
+    title: "ClearReport",
+    tagline: "Incident reporting for California assisted living.",
+    desc: "Guides care staff through LIC 624, LIC 624A, and SOC 341 reports on the web or on the phone in their hand. An AI-assisted word check flags opinion and guesswork and suggests factual wording that staff can accept or decline. Deadline tracking, admin review, and a full audit trail come built in.",
+    stack: ["AI Review", "Healthcare", "Compliance", "iOS", "Android"],
     role: "Co-founder · Full-stack build",
-    link: "clearreport.skdaddle.com",
-    href: "https://clearreport.skdaddle.com",
+    link: "useclearreport.com",
+    href: "https://www.useclearreport.com",
+    ios: "https://apps.apple.com/app/id6822159878",
+    android: "https://play.google.com/store/apps/details?id=com.skdaddle.clearreport",
   },
   {
     kind: "mutiny",
@@ -104,6 +110,8 @@ export const FEATURED: Featured[] = [
     role: "Co-founder · Full-stack build",
     link: "mutiny.skdaddle.com",
     href: "https://mutiny.skdaddle.com",
+    ios: "https://apps.apple.com/app/id6819818398",
+    android: "https://play.google.com/store/apps/details?id=com.skdaddle.mutiny",
   },
   {
     kind: "write",
@@ -220,7 +228,7 @@ export const GAMES: Other[] = [
 export const HATS: ReadonlyArray<[string, string]> = [
   ["Full-stack development", "Front to back. Whatever the job needs."],
   ["Team lead", "Leading distributed teams across products and time zones."],
-  ["Mobile apps", "Shipped consumer apps used by thousands daily."],
+  ["Mobile apps", "Three products live on iPhone and Android. Shipped consumer apps used by thousands daily."],
   ["Product management", "Budget, hiring, and roadmap across international teams."],
   ["SaaS operator", "Co-owner of skdaddle — three live products, more in build."],
   ["AI platform engineering", "LLM and MCP-based systems in production."],

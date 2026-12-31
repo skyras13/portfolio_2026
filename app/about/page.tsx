@@ -38,7 +38,7 @@ export default function AboutPage() {
               Day job: <strong>Lead Developer at Dorado Software</strong>, where I&apos;m the
               primary contributor on an MCP-based AI tool for network and data-center
               management. Side gig: I co-run <strong>skdaddle</strong>, the LLC behind{" "}
-              <strong>Tether</strong>, <strong>Clear Report</strong>, <strong>Mutiny</strong>, and the
+              <strong>Hopechest</strong>, <strong>ClearReport</strong>, <strong>Mutiny</strong>, and the
               upcoming <strong>Just Write</strong>. I also contract for{" "}
               <strong>Ag Genius</strong> on drone imaging + AI crop insights.
             </p>
