@@ -195,16 +195,16 @@ export function Hero() {
           <span>Available to talk AI strategy — let&apos;s level up yours</span>
         </div>
         <h1>
-          Software built
+          I lead teams
           <br />
-          <span className="accent">across</span>{" "}
-          <span className="stroke">industries</span>,<br />
-          one system at a time.
+          and build <span className="accent">AI platforms</span>
+          <br />
+          that <span className="stroke">ship</span>.
         </h1>
         <p className="hero-sub">
           I&apos;m <strong>Skyler Rasmussen</strong> — <strong>lead engineer</strong>,{" "}
-          <strong>AI platform engineer</strong>, and <strong>team lead</strong>. Also a
-          full-stack developer and SaaS operator, with five years of shipping across{" "}
+          <strong>AI platform engineer</strong>, and <strong>senior software developer</strong>.
+          Five years of shipping across{" "}
           <strong>hospitality</strong>,{" "}
           <strong>ed-tech</strong>, <strong>ag-tech</strong>, and{" "}
           <strong>networking + AI infrastructure</strong>. Mobile apps, enterprise platforms,

@@ -25,9 +25,12 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Skyler Rasmussen — Software Developer & AI Platform Engineer",
+  metadataBase: new URL("https://skyrasmussen.com"),
+  title: "Skyler Rasmussen — Lead Engineer, AI Platforms",
   description:
-    "Lead engineer, team lead, and AI platform engineer. Software developer across hospitality tech, ed-tech, ag-tech, and networking + AI infrastructure. Lead dev at Dorado Software. Co-founder of Skdaddle LLC.",
+    "Lead engineer, AI platform engineer, and senior software developer. Team lead with experience across hospitality tech, ed-tech, ag-tech, and networking + AI infrastructure. Lead dev at Dorado Software. Co-founder of Skdaddle LLC.",
+  openGraph: { type: "website", siteName: "Skyler Rasmussen" },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

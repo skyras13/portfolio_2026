@@ -21,9 +21,9 @@ export default function HomePage() {
             <Link href="/projects" className="home-tile">
               <div className="tile-body">
                 <div className="tile-label">Projects</div>
-                <div className="tile-title">Hopechest, ClearReport, Mutiny, enterprise AI</div>
+                <div className="tile-title">Enterprise AI, ClearReport, Hopechest, Mutiny</div>
                 <div className="tile-desc">
-                  Products I co-own, games in the works, and enterprise systems I lead.
+                  Enterprise systems I lead, products I co-own, and games in the works.
                 </div>
               </div>
               <div className="tile-arrow">→</div>
