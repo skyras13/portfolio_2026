@@ -9,13 +9,13 @@ type Photo = {
 };
 
 const PHOTOS: Photo[] = [
-  { src: "/photos/skyler.png", alt: "Skyler Rasmussen", caption: "Saratoga Springs, UT" },
+  { src: "/photos/family.jpg", alt: "The Rasmussen family and their two dogs by a lake", caption: "The whole crew" },
   { src: "/photos/byu.jpeg", alt: "BYU game day", caption: "Cougar stripes — game day" },
   { src: "/photos/cow_image.jpg", alt: "Family in cow costumes at trunk-or-treat", caption: "Trunk-or-treat, full herd" },
   { src: "/photos/dani.jpg", alt: "Skyler holding his daughter outdoors", caption: "Walks with the littles" },
   { src: "/photos/dogs.jpg", alt: "Skyler with two dogs on the couch", caption: "Two dogs, zero personal space" },
   { src: "/photos/goblin.jpg", alt: "Skyler and wife hiking in red rock", caption: "Red rock weekends" },
-  { src: "/photos/mexico.jpg", alt: "Skyler and wife at the marina", caption: "Sunsets on the water" },
+  { src: "/photos/jetski.jpg", alt: "Skyler and wife with a jet ski at sunset", caption: "Sunsets on the water" },
 ];
 
 const AUTOPLAY_MS = 5000;
